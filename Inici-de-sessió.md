@@ -7,19 +7,3 @@ Com a primer pas, tenim l'inici de sessió. Per poder accedir a CERCLES, s'ha d'
 3. Un cop autenticat, el sistema identificarà automàticament si ets un professor o un estudiant.
 
 A partir d'aquí, es diferenciaran les pantalles o funcionalitats dins d'una mateixa pantalla segons les que veu un estudiant o un professor.
-
-# Com iniciar sessió
-
-En aquesta secció s'explica com accedir a la plataforma.
-
-![Pantalla d'inici de sessió](imatges/login.png)
-
-## Passos
-
-1. Accedeix a la pàgina principal.
-2. Introdueix el teu correu electrònic.
-3. Escriu la contrasenya.
-4. Prem **Iniciar sessió**.
-
-> **Nota:** Si no recordes la contrasenya,
-> utilitza l'opció de recuperació.
