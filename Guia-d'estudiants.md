@@ -35,3 +35,7 @@ Un cop s'ha establert la connexió, i per tal de poder verificar que el compte c
 ![Captura de la pàgina de perfil connectat](ruta/a/la/teva/imatge_perfil_connectat.png)
 
 Es pot desconnectar d'aquest compte simplement fent clic al botó **"Desconnecta el compte de GitHub"**.
+
+---
+
+## Página de cursos 
