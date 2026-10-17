@@ -1,5 +1,3 @@
-# Guia d'Estudiants
-
 ## Pàgina d'inici (Home)
 
 La pàgina d'inici és la primera pantalla que apareix després d'iniciar sessió a **CERCLES**.
