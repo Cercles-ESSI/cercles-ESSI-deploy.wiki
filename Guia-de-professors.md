@@ -39,7 +39,7 @@ Aquesta pàgina mostra una llista dels cursos en els quals l'usuari està regist
 
 <img width="60%" alt="Captura de la pàgina cursos" src="https://github.com/user-attachments/assets/875e57dc-2ce9-41ce-8b42-a7cb99d24c97" />
 
-### Funcionalitats principals:
+**Funcionalitats principals:**
 
 * **Accés als detalls:** Cada curs de la llista inclou informació bàsica que permet als professors accedir fàcilment als detalls específics de cadascun d'ells.
 * **Creació de cursos:** A la part superior dreta s'inclou el botó **"Crear un nou curs"**, perquè el professor pugui registrar nous cursos al sistema.
