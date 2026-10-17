@@ -98,12 +98,12 @@ A més a més, el professor pot realitzar les següents accions des d'aquesta p�
 La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus membres.
 <img width="60%" alt="Captura de la pàgina d'un equip" src="https://github.com/user-attachments/assets/6fb78a0e-b437-492a-96d9-93e0af1516d6" />
 
-### Informació general
+**Informació general**
 * **Nom de l'equip:** Es mostra a la part superior de la pantalla.
 * **Curs associat:** Inclou el nom de l'assignatura i el quadrimestre.
 * **Organització de GitHub i/o projecte de Taiga:** Mostra l'estat de la configuració de l'organització i del projecte associat a l'equip. Si s'ha configurat correctament, s'indica amb un missatge i una icona verda.
 
-### Funcionalitats principals
+**Funcionalitats principals**
 **Accés a subpàgines** (explicades amb més detall més endavant):
 * **Dades generals de l'equip:** Proporciona un resum amb informació addicional sobre els membres i el rendiment de l'equip.
 * **Historial:** Mostra mètriques de l'evolució del codi i de la gestió del projecte per part dels membres de l'equip.
