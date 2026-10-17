@@ -63,3 +63,33 @@ En aquesta pàgina, el professor ha de completar un formulari que inclou diverso
 * **Credencials de GitHub:** Cal establir el compte de GitHub del professorat i el *token* d'accés.
 * **Gestió de tasques:** S'ha d'establir si la gestió de tasques del curs es farà amb GitHub o Taiga. Si se selecciona Taiga, s'haurà d'indicar l'enllaç del servidor de Taiga que s'utilitzarà.
 * **Períodes d'avaluació:** S'ha d'especificar el nombre de períodes d'avaluació (entre 0 i 5). Per a cada període indicat, s'han d'establir les dates d'inici i de finalització.
+
+## Pàgina de curs
+Aquesta pàgina permet a un professor gestionar en detall cada assignatura.
+<img width="60%" alt="Captura de la pàgina d'un curs" src="https://github.com/user-attachments/assets/d1c1c11b-225e-4dd1-a2a4-346b74d2c05e" />
+
+En aquesta pantalla es presenten les dades generals del curs, incloent-hi:
+
+1. **Informació bàsica del curs**:
+* Nom.
+* Any d'inici.
+* Quadrimestre.
+* Compte de GitHub del professorat i el *token* d'accés.
+* Nombre total d'estudiants.
+* Nombre total d'equips creats.
+* Nombre d'estudiants sense equip.
+* L'eina amb la qual es gestionen les tasques del curs i si és amb Taiga inclou l'enllaç del servidor a Taiga que es fa servir. 
+2. **Llista de professors del curs**: Es mostra el nom dels professors assignats a l'assignatura.
+3. **Equips**:
+* Els equips estan organitzats en seccions segons pertanyin al professor que visualitza la pantalla o a altres professors del curs.
+* Cada equip inclou els seus membres i mostra una icona de verificació (*tick*) si la seva organització de GitHub ha estat configurada correctament.
+4. **Estudiants sense equip**: Una taula amb els noms, grups i correus electrònics dels estudiants que no estan assignats a cap equip.
+
+A més a més, el professor pot realitzar les següents accions des d'aquesta pàgina:
+* **Modificar dades del curs**: Permet editar informació com els professors assignats o els detalls d'avaluació.
+* **Afegir o esborrar estudiants**: Es poden gestionar els estudiants registrats al curs.
+* **Esborrar equip**: Elimina els equips seleccionats.
+* **Crear un nou equip**: Obre un formulari per registrar un equip al curs.
+* **Desactivar curs**: Canvia l'estat del curs a inactiu.
+* **Veure comparativa dels equips**: Veure comparativa de l'estat de cada equip del curs. 
+* **Exportar a Excel**: Permet exportar la informació de cada equip del curs en format Excel.
