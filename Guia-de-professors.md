@@ -64,7 +64,7 @@ En aquesta pàgina, el professor ha de completar un formulari que inclou diverso
 * **Gestió de tasques:** S'ha d'establir si la gestió de tasques del curs es farà amb GitHub o Taiga. Si se selecciona Taiga, s'haurà d'indicar l'enllaç del servidor de Taiga que s'utilitzarà.
 * **Períodes d'avaluació:** S'ha d'especificar el nombre de períodes d'avaluació (entre 0 i 5). Per a cada període indicat, s'han d'establir les dates d'inici i de finalització.
 
-## Pàgina de curs
+## Pàgina del curs
 Aquesta pàgina permet a un professor gestionar en detall cada assignatura.
 <img width="60%" alt="Captura de la pàgina d'un curs" src="https://github.com/user-attachments/assets/d1c1c11b-225e-4dd1-a2a4-346b74d2c05e" />
 
@@ -93,3 +93,22 @@ A més a més, el professor pot realitzar les següents accions des d'aquesta p�
 * **Desactivar curs**: Canvia l'estat del curs a inactiu.
 * **Veure comparativa dels equips**: Veure comparativa de l'estat de cada equip del curs. 
 * **Exportar a Excel**: Permet exportar la informació de cada equip del curs en format Excel.
+
+## Pàgina de l'equip
+La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus membres.
+<img width="60%" alt="Captura de la pàgina d'un equip" src="https://github.com/user-attachments/assets/6fb78a0e-b437-492a-96d9-93e0af1516d6" />
+
+### Informació general
+* **Nom de l'equip:** Es mostra a la part superior de la pantalla.
+* **Curs associat:** Inclou el nom de l'assignatura i el quadrimestre.
+* **Organització de GitHub i/o projecte de Taiga:** Mostra l'estat de la configuració de l'organització i del projecte associat a l'equip. Si s'ha configurat correctament, s'indica amb un missatge i una icona verda.
+
+### Funcionalitats principals
+**Accés a subpàgines** (explicades amb més detall més endavant):
+* **Dades generals de l'equip:** Proporciona un resum amb informació addicional sobre els membres i el rendiment de l'equip.
+* **Historial:** Mostra mètriques de l'evolució del codi i de la gestió del projecte per part dels membres de l'equip.
+* **Detalls de les mètriques a GitHub i Taiga:** Mostra estadístiques detallades sobre l'activitat dels membres a l'organització de GitHub i al projecte de Taiga associat.
+* **Detalls de les avaluacions:** Proporciona una vista detallada de les avaluacions realitzades dins de l'equip.
+
+**Gestió d'estudiants:**
+* **Modificar membres:** El professor pot afegir o eliminar estudiants de l'equip. A diferència dels estudiants (que ja no poden editar-ho un cop iniciada la primera avaluació), els professors poden fer aquestes modificacions durant tota la durada del curs.
