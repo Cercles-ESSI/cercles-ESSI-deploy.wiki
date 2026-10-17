@@ -104,6 +104,7 @@ La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus memb
 * **Organització de GitHub i/o projecte de Taiga:** Mostra l'estat de la configuració de l'organització i del projecte associat a l'equip. Si s'ha configurat correctament, s'indica amb un missatge i una icona verda.
 
 **Funcionalitats principals**
+
 **Accés a subpàgines** (explicades amb més detall més endavant):
 * **Dades generals de l'equip:** Proporciona un resum amb informació addicional sobre els membres i el rendiment de l'equip.
 * **Historial:** Mostra mètriques de l'evolució del codi i de la gestió del projecte per part dels membres de l'equip.
