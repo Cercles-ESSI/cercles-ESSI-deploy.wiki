@@ -33,4 +33,33 @@ Es pot desconnectar d'aquest compte simplement fent clic al botó **"Desconnecta
 
 ---
 
-## Página de cursos
+## Pàgina de cursos
+
+Aquesta pàgina mostra una llista dels cursos en els quals l'usuari està registrat com a professor, tant els actius com els inactius (aquests últims es poden consultar a la pestanya "Inactius").
+
+<img width="60%" alt="Captura de la pàgina cursos" src="https://github.com/user-attachments/assets/875e57dc-2ce9-41ce-8b42-a7cb99d24c97" />
+
+### Funcionalitats principals:
+
+* **Accés als detalls:** Cada curs de la llista inclou informació bàsica que permet als professors accedir fàcilment als detalls específics de cadascun d'ells.
+* **Creació de cursos:** A la part superior dreta s'inclou el botó **"Crear un nou curs"**, perquè el professor pugui registrar nous cursos al sistema.
+* **Registre de docents:** També a la part superior dreta hi ha el botó **"Afegir professor"**, dissenyat perquè un professor pugui registrar un de nou a la base de dades.
+
+A més a més, en aquesta captura es pot apreciar la barra lateral de navegació. Aquesta barra està visible en totes les pantalles de l'aplicació per tal de garantir un accés fàcil i ràpid a la resta de seccions.
+
+## Pàgina de creació d'un curs
+<img width="60%" alt="Captura de la pàgina crear curs" src="https://github.com/user-attachments/assets/c7033f60-60e9-4a3c-b55d-93b6790f1660" />
+
+En aquesta pàgina, el professor ha de completar un formulari que inclou diversos camps per a configurar el curs:
+
+* **Nom de l'assignatura:** Camp obligatori on s'ha d'indicar el nom de l'assignatura.
+* **Any d'inici:** Selecció de l'any en què començarà el curs. Per simplicitat, només s'ofereixen els pròxims cinc anys disponibles.
+* **Quadrimestre:** Selecció entre dues opcions: Tardor o Primavera.
+* **Professors associats:** Es presenta una llista de professors actius a la base de dades, d'entre els quals s'han de seleccionar els que participaran en el curs.
+* **Llistat d'estudiants (Arxiu Excel):** Cal pujar un arxiu Excel amb els estudiants que participaran en el curs. Aquest arxiu ha de contenir exactament tres columnes:
+    * **Grup:** Indica el grup al qual pertany l'estudiant.
+    * **Cognoms, Nom:** Cognoms i nom de l'estudiant (estrictament en aquest ordre i separats per una coma).
+    * **Correu electrònic:** Correu electrònic de l'estudiant.
+* **Credencials de GitHub:** Cal establir el compte de GitHub del professorat i el *token* d'accés.
+* **Gestió de tasques:** S'ha d'establir si la gestió de tasques del curs es farà amb GitHub o Taiga. Si se selecciona Taiga, s'haurà d'indicar l'enllaç del servidor de Taiga que s'utilitzarà.
+* **Períodes d'avaluació:** S'ha d'especificar el nombre de períodes d'avaluació (entre 0 i 5). Per a cada període indicat, s'han d'establir les dates d'inici i de finalització.
