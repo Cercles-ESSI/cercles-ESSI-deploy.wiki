@@ -25,7 +25,7 @@ En aquesta pàgina trobem els camps necessaris per validar l'organització de Gi
 
 Perquè el sistema validi l'**organització de GitHub**, aquesta ha de complir els requisits següents:
 * *()*
-* *(Afegeix aquí el segon requisit)*
+* *()*
 
 Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els requisits següents:
 * *()*
