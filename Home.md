@@ -10,7 +10,7 @@ En aquesta guia trobaràs les instruccions necessàries per a conèixer-ne les f
 
 | Apartat | Descripció |
 | --- | --- |
-| [Accés a la plataforma](https://github.com/Cercles-ESSI/cercles-ESSI-deploy/wiki/Inici-de-sessi%C3%B3) | Aprèn a accedir a la plataforma amb el teu compte universitari. |
+| [Accés a la plataforma](https://github.com/Cercles-ESSI/cercles-ESSI-deploy/wiki/Acc%C3%A9s-a-la-plataforma) | Aprèn a accedir a la plataforma amb el teu compte universitari. |
 | [Guia d'estudiants](https://github.com/Cercles-ESSI/cercles-ESSI-deploy/wiki/Guia-d%27estudiants) | Consulta les funcionalitats disponibles per als estudiants. |
 | [Guia de professors](https://github.com/Cercles-ESSI/cercles-ESSI-deploy/wiki/Guia-de-professors) | Descobreix les eines disponibles per als professors. |
 
