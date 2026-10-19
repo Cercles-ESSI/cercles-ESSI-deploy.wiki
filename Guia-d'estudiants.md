@@ -19,3 +19,19 @@ La pantalla de creació d'equips està dissenyada perquè tant professors com es
 **Procés de creació**
 1. Després de completar tots els camps i seleccionar els membres, cal fer clic al botó **"Crear Equip"**. Això mostrarà una finestra emergent (*pop-up*) amb les dades per tal de confirmar la creació de l'equip.
 2. Si les dades introduïdes són correctes i es confirma l'acció, l'equip es crea i passa a ser visible a la pàgina d'equips.
+
+## Pàgina del equip
+En aquesta pàgina trobem els camps necessaris per validar l'organització de GitHub de l'equip i, en cas que el curs es gestioni amb Taiga, també per validar el projecte de Taiga associat.
+
+Perquè el sistema validi l'**organització de GitHub**, aquesta ha de complir els requisits següents:
+* *()*
+* *(Afegeix aquí el segon requisit)*
+
+Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els requisits següents:
+* *()*
+* *()*
+
+Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció; però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
+
+## pàgina per avaluar
+
