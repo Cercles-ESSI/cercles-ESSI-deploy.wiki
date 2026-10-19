@@ -23,6 +23,7 @@ La pantalla de creació d'equips està dissenyada perquè tant professors com es
 ## Pàgina del equip
 En aquesta pàgina trobem els camps necessaris per validar l'organització de GitHub de l'equip i, en cas que el curs es gestioni amb Taiga, també per validar el projecte de Taiga associat.
 
+**Procés de validació**
 Perquè el sistema validi l'**organització de GitHub**, aquesta ha de complir els requisits següents:
 * *()*
 * *()*
@@ -31,7 +32,9 @@ Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els req
 * *()*
 * *()*
 
-Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció; però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
+Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció, però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
 
-## pàgina per avaluar
+**Procés d'avaluació**
+
+## Pàgina per avaluar
 
