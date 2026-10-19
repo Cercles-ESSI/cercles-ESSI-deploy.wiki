@@ -1,4 +1,4 @@
 * [[Home]]
-  * [[Accés a la plataforma]]
+  * [[Accés i configuració inicial]]
   * [[Guia d'estudiants]]
   * [[Guia de professors]]
