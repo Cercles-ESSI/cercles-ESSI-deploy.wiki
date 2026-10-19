@@ -34,7 +34,12 @@ Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els req
 
 Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció, però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
 
-**Procés d'avaluació**
+**Avís d'avaluació**
+Aquest avís surtira cada cop a finals dels periodes seleccionats per el professor al crear el curs i es la que permetra . 
 
 ## Pàgina per avaluar
+En aquesta vista, es mostren els companys de l'equip, incloent al propi estudiant. Cada membre ha de rebre una puntuació segons l'avaluaciacó del estudiant.
+
+La suma total de totes les puntuacions assignades ha de ser equivalent al número de membres del equip multplicat per 10. Aixo inclou la autoevaluació, que també s'ha de fer. Un cop completada les puntuacions, es pot enviar l'avaluació utilitzant el bóto "Enviar" al final de la pàgina.
+
 
