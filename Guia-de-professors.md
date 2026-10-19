@@ -59,6 +59,23 @@ A més a més, el professor pot realitzar les següents accions des d'aquesta p�
 * **Veure comparativa dels equips**: Veure comparativa de l'estat de cada equip del curs. 
 * **Exportar a Excel**: Permet exportar la informació de cada equip del curs en format Excel.
 
+## Creació d'un equip
+La pantalla de creació d'equips està dissenyada perquè tant professors com estudiants puguin crear nous equips dins dels cursos.
+
+**Informació general**
+* **Nom de l'equip:** És un camp obligatori on s'ha d'escriure un nom per identificar l'equip.
+* **Selecció del curs:** El curs ja està preseleccionat, ja que aquesta pàgina només és accessible des de la pàgina de detalls d'un curs.
+* **Professor avaluador:** S'ha de seleccionar un professor del curs, que serà el responsable d'avaluar l'equip.
+
+**Selecció de membres**
+* Es mostra una llista d'estudiants que pertanyen al curs però que encara no formen part de cap equip.
+* Es poden buscar estudiants pel seu nom utilitzant la barra de cerca disponible.
+* És obligatori seleccionar almenys un membre per poder crear l'equip.
+
+**Procés de creació**
+1. Després de completar tots els camps i seleccionar els membres, cal fer clic al botó **"Crear Equip"**. Això mostrarà una finestra emergent (*pop-up*) amb les dades per tal de confirmar la creació de l'equip.
+2. Si les dades introduïdes són correctes i es confirma l'acció, l'equip es crea i passa a ser visible a la pàgina d'equips del curs corresponent.
+
 ## Pàgina de l'equip
 La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus membres.
 <img width="60%" alt="Captura de la pàgina d'un equip" src="https://github.com/user-attachments/assets/6fb78a0e-b437-492a-96d9-93e0af1516d6" />
