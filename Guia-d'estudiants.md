@@ -1,9 +1,18 @@
 ## Pàgina de cursos 
 En aquesta pàgina com a estudiant es pot veure tant com els teus cursos actius com els inactius que es troben dins del desplegable.
 
-## Pàgina d'un curs
+## Pàgina d'equips ("Els meus equips")
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/c0d02f37-0619-4588-93c8-b84f23223f6e" />
+Aquesta pàgina és el panell principal on l'estudiant pot gestionar i visualitzar tots els seus grups de treball, tant els actuals com els de cursos passats.
+
+**Funcionalitats principals**
+
+* **Targetes d'equips actius:** A la secció "Equips de cursos actius", es mostren en format de targeta tots els equips als quals pertany l'estudiant actualment. Cada targeta indica el nom de l'equip i l'assignatura o curs associat (acompanyat d'una icona de birret). Fent clic a sobre de qualsevol d'aquestes targetes, s'accedeix a la pàgina de detalls d'aquell equip específic.
+* **Creació d'un nou equip:** A la part superior dreta de la pantalla hi ha el botó **"+ Crear un nou equip"**. Aquest botó redirigeix al formulari que permet a l'estudiant registrar un nou grup de treball per a una assignatura en la qual estigui matriculat.
+* **Historial d'equips inactius:** A la part inferior de la pantalla hi ha un desplegable anomenat **"Veure equips de cursos inactius"**. En fer-hi clic, es desplega una llista amb els equips dels quals l'estudiant va formar part en semestres o anys acadèmics anteriors, permetent-ne la consulta històrica.
 
 ## Creació d'un equip
+
 La pantalla de creació d'equips està dissenyada perquè tant professors com estudiants puguin crear nous equips dins dels cursos.
 
 **Informació general**
