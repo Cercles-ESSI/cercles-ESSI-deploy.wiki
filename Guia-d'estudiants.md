@@ -1,6 +1,3 @@
-## Pàgina de cursos 
-En aquesta pàgina com a estudiant es pot veure tant com els teus cursos actius com els inactius que es troben dins del desplegable.
-
 ## Pàgina d'equips ("Els meus equips")
 <img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/c0d02f37-0619-4588-93c8-b84f23223f6e" />
 
