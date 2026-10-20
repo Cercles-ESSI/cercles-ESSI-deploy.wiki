@@ -3,6 +3,7 @@ En aquesta pàgina com a estudiant es pot veure tant com els teus cursos actius 
 
 ## Pàgina d'equips ("Els meus equips")
 <img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/c0d02f37-0619-4588-93c8-b84f23223f6e" />
+
 Aquesta pàgina és el panell principal on l'estudiant pot gestionar i visualitzar tots els seus grups de treball, tant els actuals com els de cursos passats.
 
 **Funcionalitats principals**
