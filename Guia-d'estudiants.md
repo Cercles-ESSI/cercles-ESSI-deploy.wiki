@@ -45,7 +45,9 @@ Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els req
 Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció, però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
 
 **Avís d'avaluació**
-Aquest avís surtira cada cop a finals dels periodes seleccionats per el professor al crear el curs i es la que permetra . 
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/3425eaaf-9100-404a-abb7-51e903ff9d07" />
+
+Aquest avís sortirà cada cop a finals dels períodes seleccionats pel professor en crear el curs i és la que permetrà a l'estudiant accedir a la pàgina per avaluar als seus companys. 
 
 ## Pàgina per avaluar
 En aquesta vista, es mostren els companys de l'equip, incloent al propi estudiant. Cada membre ha de rebre una puntuació segons l'avaluaciacó del estudiant.
