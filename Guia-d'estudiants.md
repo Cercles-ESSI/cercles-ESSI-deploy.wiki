@@ -47,6 +47,7 @@ Un cop validats, aquesta organització i aquest projecte quedaran vinculats ofic
 **Avís d'avaluació**
 
 <img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/3425eaaf-9100-404a-abb7-51e903ff9d07" />
+
 Aquest avís sortirà cada cop a finals dels períodes seleccionats pel professor en crear el curs i és la que permetrà a l'estudiant accedir a la pàgina per avaluar als seus companys. 
 
 ## Pàgina per avaluar
