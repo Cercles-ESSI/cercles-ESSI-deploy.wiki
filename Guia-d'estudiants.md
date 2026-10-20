@@ -35,13 +35,18 @@ La pantalla de creació d'equips està dissenyada perquè tant professors com es
 En aquesta pàgina trobem els camps necessaris per validar l'organització de GitHub de l'equip i, en cas que el curs es gestioni amb Taiga, també per validar el projecte de Taiga associat.
 
 **Procés de validació**
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/83f9d651-32b4-495c-bf0c-24e8ec910314" />
+
 Perquè el sistema validi l'**organització de GitHub**, aquesta ha de complir els requisits següents:
-* *()*
-* *()*
+* El professor ha de ser membre de l'organització i tenir permisos de propietari (*owner*).
+* Tots els membres de l'equip han de tenir el seu compte de GitHub configurat a CERCLES.
+* Tots els membres de l'equip han de pertànyer a l'organització de GitHub.
 
 Perquè el sistema validi el **projecte de Taiga**, aquest ha de complir els requisits següents:
-* *()*
-* *()*
+* El professor ha de ser membre del projecte.
+* Tots els membres de l'equip han de tenir un compte de Taiga.
+* Tots els membres de l'equip han de pertànyer al projecte de Taiga.
+* El projecte ha de ser públic.
 
 Un cop validats, aquesta organització i aquest projecte quedaran vinculats oficialment a l'equip. També hi ha l'opció de desconnectar-los si cal fer alguna correcció, però atenció, **un cop passada la primera iteració, aquestes dades ja no es podran modificar**.
 
@@ -51,9 +56,13 @@ Un cop validats, aquesta organització i aquest projecte quedaran vinculats ofic
 
 Aquest avís sortirà cada cop a finals dels períodes seleccionats pel professor en crear el curs i és la que permetrà a l'estudiant accedir a la pàgina per avaluar als seus companys. 
 
-## Pàgina per avaluar
-En aquesta vista, es mostren els companys de l'equip, incloent al propi estudiant. Cada membre ha de rebre una puntuació segons l'avaluaciacó del estudiant.
+## Pàgina d'avaluació
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/32552de6-7e36-41fb-81b3-d087045d307c" />
 
-La suma total de totes les puntuacions assignades ha de ser equivalent al número de membres del equip multplicat per 10. Aixo inclou la autoevaluació, que també s'ha de fer. Un cop completada les puntuacions, es pot enviar l'avaluació utilitzant el bóto "Enviar" al final de la pàgina.
+En aquesta vista es mostren tots els companys de l'equip, incloent-hi el mateix estudiant. Cada membre ha de rebre una puntuació segons la valoració de l'estudiant que realitza l'avaluació.
 
+**Sistema de puntuació i enviament**
+* **Repartiment de punts:** La suma total de totes les puntuacions assignades ha de ser exactament equivalent al nombre de membres de l'equip multiplicat per 10. 
+* **Autoavaluació:** Aquesta norma de suma total inclou l'autoavaluació, que també és obligatòria i s'ha de realitzar.
+* **Enviament:** Un cop completades totes les puntuacions de l'equip, es pot enviar l'avaluació fent clic al botó **"Enviar"**, situat al final de la pàgina.
 
