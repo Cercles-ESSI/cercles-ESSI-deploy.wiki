@@ -13,6 +13,7 @@ Aquesta pàgina és el panell principal on l'estudiant pot gestionar i visualitz
 * **Historial d'equips inactius:** A la part inferior de la pantalla hi ha un desplegable anomenat **"Veure equips de cursos inactius"**. En fer-hi clic, es desplega una llista amb els equips dels quals l'estudiant va formar part en semestres o anys acadèmics anteriors, permetent-ne la consulta històrica.
 
 ## Creació d'un equip
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/ad7d2544-e65b-4e69-8f1e-7a36d5b0153c" />
 
 La pantalla de creació d'equips està dissenyada perquè tant professors com estudiants puguin crear nous equips dins dels cursos.
 
@@ -30,7 +31,7 @@ La pantalla de creació d'equips està dissenyada perquè tant professors com es
 1. Després de completar tots els camps i seleccionar els membres, cal fer clic al botó **"Crear Equip"**. Això mostrarà una finestra emergent (*pop-up*) amb les dades per tal de confirmar la creació de l'equip.
 2. Si les dades introduïdes són correctes i es confirma l'acció, l'equip es crea i passa a ser visible a la pàgina d'equips.
 
-## Pàgina del equip
+## Pàgina de l'equip
 En aquesta pàgina trobem els camps necessaris per validar l'organització de GitHub de l'equip i, en cas que el curs es gestioni amb Taiga, també per validar el projecte de Taiga associat.
 
 **Procés de validació**
