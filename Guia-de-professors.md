@@ -102,6 +102,7 @@ La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus memb
 Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de cada equip a través de diverses taules i gràfics.
 
 ### Taula de mètriques de contribucions d'usuaris
+<img width="60%" alt="Captura desde 2026-10-04 13-08-50" src="https://github.com/user-attachments/assets/f1e6d5f8-5ee3-4087-9978-e85e6d290374" />
 
 * **#Commits:** Quantitat de *commits* realitzats per cada membre de l'equip.
 * **#Línies ++:** Nombre total de línies de codi afegides per cada membre.
