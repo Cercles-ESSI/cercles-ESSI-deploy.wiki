@@ -101,6 +101,8 @@ La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus memb
 
 Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de cada equip a través de diverses taules i gràfics.
 
+> **💡 Nota sobre la sincronització:** Tant en aquesta pàgina com a la de mètriques de tasques, s'inclou el botó **"Forçar sincronització"**. Aquest botó serveix per tornar a descarregar i sincronitzar totes les dades de l'equip des de zero, ignorant el registre de l'última vegada que es van actualitzar les mètriques.
+
 ### Taula de mètriques de contribucions d'usuaris
 <img width="60%" alt="Captura desde 2026-10-04 13-08-50" src="https://github.com/user-attachments/assets/f1e6d5f8-5ee3-4087-9978-e85e6d290374" />
 
@@ -121,6 +123,7 @@ Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de c
 Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de gestió de cada equip. Segons l'eina escollida a l'hora de crear el curs, es mostraran les mètriques corresponents a Taiga o a GitHub.
 
 ### Mètriques de Taiga
+<img width="60%" alt="Captura desde 2026-10-15 18-42-02" src="https://github.com/user-attachments/assets/1b22905a-54e0-4792-a9df-478a0ac4ff38" />
 
 **1. Taules d'històries d'usuari i tasques**
 * **Total tasques:** Quantitat de tasques assignades a cada membre.
