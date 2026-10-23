@@ -156,6 +156,8 @@ Es llisten en detall totes les històries d'usuari creades al projecte de Taiga,
 
 ### Mètriques de GitHub
 
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/2f49f035-2094-4ebb-8d8f-b43b4adec760" />
+
 **1. Taules d'històries d'usuari i tasques**
 * **Històries d'usuari:** Quantitat d'històries d'usuari assignades a cada membre.
 * **Històries d'usuari tancades:** Quantitat d'històries d'usuari assignades i tancades per cada membre.
