@@ -170,3 +170,16 @@ Es llisten en detall totes les històries d'usuari creades al projecte de Taiga,
 **3. Gràfics de mètriques**
 * **Elements tancats:** Gràfic de barres que mostra quantes històries d'usuari i tasques ha tancat cada membre en total.
 * **Distribució d'històries d'usuari:** Gràfic circular que il·lustra la proporció d'històries d'usuari totals assignades a cada membre.
+
+## Pàgina d'historial de dades de l'equip
+Aquesta pantalla serveix per veure l'evolució de l'equip durant cada iteració.
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/551028db-2894-4e22-acf2-71d8479ee9d6" />
+
+Al final de cada iteració es calcula l'avançament de cada membre de l'equip, tant pel que fa al codi com a la gestió de tasques. Aquesta pàgina s'actualitza automàticament al final de cada iteració (segons les dates establertes pel professor en crear el curs) i les dades es calculen a les 23:59 h del dia de finalització.
+
+En total es mostren 4 gràfics de línies evolutives que contenen la informació següent:
+* **Tasques tancades:** El total de tasques tancades durant cada iteració.
+* **Punts d'esforç / Històries d'usuari:** El total de punts d'esforç assignats durant cada iteració (si el curs es gestiona amb Taiga) o el total d'històries d'usuari tancades (si el curs es gestiona amb GitHub).
+* **Commits:** El nombre de *commits* realitzats en cada iteració.
+* **Línies de codi modificades:** El nombre total de línies de codi modificades, que correspon a la suma de les línies afegides i les línies eliminades.
