@@ -209,4 +209,15 @@ A sota del resum global, es mostra una taula específica per a cada període d'a
 Per facilitar la interpretació de les dades, les taules utilitzen el codi de colors següent:
 * **Verd:** Representa valors superiors a 11, indicant avaluacions altes.
 * **Vermell:** Representa valors inferiors a 9, destacant avaluacions baixes.
-* **Blau:** Apareix únicament a la diagonal de les taules d'avaluació, indicant le
+* **Blau:** Apareix únicament a la diagonal de les taules d'avaluació, indicant les autoavaluacions realitzades pels mateixos estudiants.
+
+## Pàgina de reums de metriques d'un equip
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/0d97d596-dec4-453b-85b6-94752aa3ff7c" />
+
+A la pàgina de resum de l'equip es poden visualitzar de forma conjunta les taules de mètriques de contribucions dels usuaris i les mètriques d'històries d'usuari i tasques (Taiga/GitHub), així com la taula resum d'avaluacions.
+
+Al final de la pàgina s'inclou un gràfic de tipus aranya (radar) per comparar visualment el rendiment global i les aportacions de cada membre.
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/b575d1fa-9e62-49a1-9074-2b3640392608" />
+
+Aquesta vista té com a objectiu proporcionar una visió general de tota la informació rellevant de l'equip en un únic lloc. Si es requereix més detall, el professor pot accedir a qualsevol de les subpàgines específiques per aprofundir en les dades de GitHub, Taiga o en les avaluacions.
