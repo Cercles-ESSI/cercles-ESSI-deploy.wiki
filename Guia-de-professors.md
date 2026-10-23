@@ -95,3 +95,64 @@ La pàgina de l'equip mostra informació rellevant sobre l'equip i els seus memb
 
 **Gestió d'estudiants:**
 * **Modificar membres:** El professor pot afegir o eliminar estudiants de l'equip. A diferència dels estudiants (que ja no poden editar-ho un cop iniciada la primera avaluació), els professors poden fer aquestes modificacions durant tota la durada del curs.
+
+
+## Pàgina de detalls de les mètriques de codi (GitHub)
+
+Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de cada equip a través de diverses taules i gràfics.
+
+### Taula de mètriques de contribucions d'usuaris
+
+* **#Commits:** Quantitat de *commits* realitzats per cada membre de l'equip.
+* **#Línies ++:** Nombre total de línies de codi afegides per cada membre.
+* **#Línies -:** Nombre total de línies de codi eliminades per cada membre.
+* **#PRs Creats:** Quantitat de *pull requests* creades per cada membre.
+* **#PRs Fusionats:** Quantitat de *pull requests* fusionades per cada membre.
+* **Mitjana general:** A l'última columna es mostra la mitjana per a cada mètrica considerant tots els membres.
+
+### Gràfics de mètriques
+
+* **Distribució de commits:** Gràfic circular que mostra la proporció de *commits* realitzats per cada membre de l'equip.
+* **Línies afegides i eliminades:** Gràfic de barres que compara les línies de codi afegides i eliminades per cada membre.
+
+## Pàgina de detalls de les mètriques de tasques (Taiga/GitHub)
+
+Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de gestió de cada equip. Segons l'eina escollida a l'hora de crear el curs, es mostraran les mètriques corresponents a Taiga o a GitHub.
+
+### Mètriques de Taiga
+
+**1. Taules d'històries d'usuari i tasques**
+* **Total tasques:** Quantitat de tasques assignades a cada membre.
+* **Total històries participades:** Quantitat d'històries d'usuari en les quals ha participat. Es calcula tenint en compte si l'estudiant té alguna tasca assignada dins de la història.
+* **Percentatges:** Una segona taula inferior mostra aquests mateixos valors en format de percentatge.
+
+**2. Detalls d'històries d'usuari**
+Es llisten en detall totes les històries d'usuari creades al projecte de Taiga, especificant el següent:
+* **Estat i esforç:** L'estat actual de la història i el nombre d'*Story Points* que té assignats.
+* **Sprint:** L'*sprint* on es troba la història.
+* **Repartiment de tasques:** Columnes individuals per a cada membre de l'equip on s'indica la quantitat de tasques que tenen assignades dins d'aquesta història.
+* **Tasques sense assignar:** Quantitat de tasques pendents d'assignar, si n'hi ha.
+* **Recompte total:** Recompte del total de tasques de la història i del total de membres que hi estan treballant.
+
+**3. Gràfics de mètriques**
+* **Repartiment de tasques:** Gràfic circular que mostra la proporció de tasques repartides entre els membres de l'equip.
+* **Participació en històries:** Gràfic circular de la proporció d'històries on ha participat cada membre.
+* **Històries i tasques:** Gràfic de barres apilades que contrasta les històries (i tasques) obertes i tancades per a cada membre de l'equip.
+* **Punts d'esforç (SP):** Gràfic de barres que mostra la proporció d'*Story Points* assignats a cada membre.
+
+### Mètriques de GitHub
+
+**1. Taules d'històries d'usuari i tasques**
+* **Històries d'usuari:** Quantitat d'històries d'usuari assignades a cada membre.
+* **Històries d'usuari tancades:** Quantitat d'històries d'usuari assignades i tancades per cada membre.
+* **Tasques:** Quantitat de tasques assignades a cada membre.
+* **Tasques tancades:** Quantitat de tasques assignades i tancades per cada membre.
+* **Mitjana:** A l'última columna es mostra la mitjana aritmètica de les mètriques de cada fila.
+
+**2. Taules de detalls**
+* **Detalls d'històries d'usuari:** Es llisten totes les històries creades com a *issues* a GitHub que continguin una etiqueta vàlida ("user story", "historia de usuario" o "història d'usuari"). S'indica a quin membre està assignada. Si no té responsable, la darrera columna marca "No assignat".
+* **Detalls de tasques:** Funcionament idèntic al de les històries d'usuari, però filtrant exclusivament per les etiquetes vàlides de tasques ("task", "tarea" o "tasca").
+
+**3. Gràfics de mètriques**
+* **Elements tancats:** Gràfic de barres que mostra quantes històries d'usuari i tasques ha tancat cada membre en total.
+* **Distribució d'històries d'usuari:** Gràfic circular que il·lustra la proporció d'històries d'usuari totals assignades a cada membre.
