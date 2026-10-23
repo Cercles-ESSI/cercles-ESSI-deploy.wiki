@@ -218,6 +218,6 @@ Per facilitar la interpretació de les dades, les taules utilitzen el codi de co
 A la pàgina de resum de l'equip es poden visualitzar de forma conjunta les taules de mètriques de contribucions dels usuaris i les mètriques d'històries d'usuari i tasques (Taiga/GitHub), així com la taula resum d'avaluacions.
 
 Al final de la pàgina s'inclou un gràfic de tipus aranya (radar) per comparar visualment el rendiment global i les aportacions de cada membre.
-<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/b575d1fa-9e62-49a1-9074-2b3640392608" />
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/768cc701-4ab8-414e-9ec4-3ec86d243dcc" />
 
 Aquesta vista té com a objectiu proporcionar una visió general de tota la informació rellevant de l'equip en un únic lloc. Si es requereix més detall, el professor pot accedir a qualsevol de les subpàgines específiques per aprofundir en les dades de GitHub, Taiga o en les avaluacions.
