@@ -183,3 +183,30 @@ En total es mostren 4 gràfics de línies evolutives que contenen la informació
 * **Punts d'esforç / Històries d'usuari:** El total de punts d'esforç assignats durant cada iteració (si el curs es gestiona amb Taiga) o el total d'històries d'usuari tancades (si el curs es gestiona amb GitHub).
 * **Commits:** El nombre de *commits* realitzats en cada iteració.
 * **Línies de codi modificades:** El nombre total de línies de codi modificades, que correspon a la suma de les línies afegides i les línies eliminades.
+
+## Pàgina d'avaluacions
+Aquesta pàgina proporciona un desglossament de les avaluacions realitzades pels estudiants dins d'un equip. La informació s'estructura en les seccions següents:
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/647b9c6a-3a54-4f79-94cd-45a55191f0c5" />
+
+** Taula resum**
+
+A la part superior es presenta una taula que conté un resum global:
+* **Columnes per estudiant:** Cada columna representa un membre de l'equip.
+* **Mitjana de companys:** Mostra la mitjana de les avaluacions rebudes per cada estudiant per part dels seus companys al llarg de tots els períodes d'avaluació.
+* **Mitjana d'autoavaluacions:** Indica la mitjana de les autoavaluacions realitzades per cada estudiant en els diferents períodes.
+
+** Taules per període d'avaluació**
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/f4b1d41a-a877-45ea-aa8d-a5eff31f412b" />
+
+A sota del resum global, es mostra una taula específica per a cada període d'avaluació amb la informació següent:
+* **Files i columnes:** Cada fila i columna correspon a un estudiant. Les interseccions mostren la puntuació que un estudiant ha donat a un altre (o a si mateix, en el cas de la diagonal).
+* **Última fila:** Indica la mitjana de les puntuacions que cada estudiant ha rebut dels seus companys durant aquell període concret.
+
+** Sistema de colors**
+
+Per facilitar la interpretació de les dades, les taules utilitzen el codi de colors següent:
+* **Verd:** Representa valors superiors a 11, indicant avaluacions altes.
+* **Vermell:** Representa valors inferiors a 9, destacant avaluacions baixes.
+* **Blau:** Apareix únicament a la diagonal de les taules d'avaluació, indicant le
