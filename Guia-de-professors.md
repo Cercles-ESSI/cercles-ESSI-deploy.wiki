@@ -156,9 +156,10 @@ Es llisten en detall totes les històries d'usuari creades al projecte de Taiga,
 
 ### Mètriques de GitHub
 
+**1. Taules d'històries d'usuari i tasques**
+
 <img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/2f49f035-2094-4ebb-8d8f-b43b4adec760" />
 
-**1. Taules d'històries d'usuari i tasques**
 * **Històries d'usuari:** Quantitat d'històries d'usuari assignades a cada membre.
 * **Històries d'usuari tancades:** Quantitat d'històries d'usuari assignades i tancades per cada membre.
 * **Tasques:** Quantitat de tasques assignades a cada membre.
@@ -166,10 +167,16 @@ Es llisten en detall totes les històries d'usuari creades al projecte de Taiga,
 * **Mitjana:** A l'última columna es mostra la mitjana aritmètica de les mètriques de cada fila.
 
 **2. Taules de detalls**
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/fc245113-da93-4230-9c3a-ff4ca31343fe" />
+
 * **Detalls d'històries d'usuari:** Es llisten totes les històries creades com a *issues* a GitHub que continguin una etiqueta vàlida ("user story", "historia de usuario" o "història d'usuari"). S'indica a quin membre està assignada. Si no té responsable, la darrera columna marca "No assignat".
 * **Detalls de tasques:** Funcionament idèntic al de les històries d'usuari, però filtrant exclusivament per les etiquetes vàlides de tasques ("task", "tarea" o "tasca").
 
 **3. Gràfics de mètriques**
+
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/7d8feb81-b15d-40e7-b6fc-9dbffd5a705e" />
+
 * **Elements tancats:** Gràfic de barres que mostra quantes històries d'usuari i tasques ha tancat cada membre en total.
 * **Distribució d'històries d'usuari:** Gràfic circular que il·lustra la proporció d'històries d'usuari totals assignades a cada membre.
 
