@@ -114,6 +114,7 @@ Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de c
 * **Mitjana general:** A l'última columna es mostra la mitjana per a cada mètrica considerant tots els membres.
 
 ### Gràfics de mètriques
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/e8c86489-66e2-446b-96f1-8aa04572c05f" />
 
 * **Distribució de commits:** Gràfic circular que mostra la proporció de *commits* realitzats per cada membre de l'equip.
 * **Línies afegides i eliminades:** Gràfic de barres que compara les línies de codi afegides i eliminades per cada membre.
@@ -131,6 +132,8 @@ Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de g
 * **Percentatges:** Una segona taula inferior mostra aquests mateixos valors en format de percentatge.
 
 **2. Detalls d'històries d'usuari**
+<img width="60" alt="imagen" src="https://github.com/user-attachments/assets/96a5d5fb-1b8c-47c2-a1f8-6a297f1675a1" />
+
 Es llisten en detall totes les històries d'usuari creades al projecte de Taiga, especificant el següent:
 * **Estat i esforç:** L'estat actual de la història i el nombre d'*Story Points* que té assignats.
 * **Sprint:** L'*sprint* on es troba la història.
@@ -139,6 +142,8 @@ Es llisten en detall totes les històries d'usuari creades al projecte de Taiga,
 * **Recompte total:** Recompte del total de tasques de la història i del total de membres que hi estan treballant.
 
 **3. Gràfics de mètriques**
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/2a5081f1-e5c5-4c8c-8d09-83c8484a7f85" />
+
 * **Repartiment de tasques:** Gràfic circular que mostra la proporció de tasques repartides entre els membres de l'equip.
 * **Participació en històries:** Gràfic circular de la proporció d'històries on ha participat cada membre.
 * **Històries i tasques:** Gràfic de barres apilades que contrasta les històries (i tasques) obertes i tancades per a cada membre de l'equip.
