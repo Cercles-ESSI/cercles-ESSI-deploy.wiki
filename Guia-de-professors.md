@@ -136,7 +136,7 @@ Aquesta pantalla permet realitzar una anàlisi exhaustiva de les mètriques de g
 
 **2. Detalls d'històries d'usuari**
 
-<img width="60" alt="imagen" src="https://github.com/user-attachments/assets/96a5d5fb-1b8c-47c2-a1f8-6a297f1675a1" />
+<img width="60%" alt="imagen" src="https://github.com/user-attachments/assets/96a5d5fb-1b8c-47c2-a1f8-6a297f1675a1" />
 
 Es llisten en detall totes les històries d'usuari creades al projecte de Taiga, especificant el següent:
 * **Estat i esforç:** L'estat actual de la història i el nombre d'*Story Points* que té assignats.
